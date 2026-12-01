@@ -21,6 +21,7 @@ description: "Discover and access my collection of hosted applications and tools
   <div class="apps-callout">
     <p>
       A small collection of apps and tools I’ve built or deployed, all linked from one place.
+      I build websites and apps for businesses at <a href="https://labs.shiv19.com/">Shiv19Labs</a>.
     </p>
     <div class="apps-stats">
       <span>{{ visible_apps | size }} live apps</span>

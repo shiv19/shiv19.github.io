@@ -138,6 +138,8 @@ If we ever meet in person, there's a decent chance I'll show up straight from a 
 
 Need a second set of eyes on a mobile architecture, a performance intervention, or help getting a team productive with AI coding agents? I take on the occasional consultation and remote debugging session for teams worldwide. I no longer do NativeScript work day to day, but a legacy NativeScript codebase does not scare me.
 
+I also build websites and mobile apps for New Zealand businesses at [Shiv19Labs](https://labs.shiv19.com/), my software lab in Auckland. If your business needs a new site, a faster one, or an app, start there.
+
 [sp@shiv19.com](mailto:sp@shiv19.com)
 
 Curious about the full career timeline? Let's connect on [LinkedIn](https://www.linkedin.com/in/multishiv19/).
