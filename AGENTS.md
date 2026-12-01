@@ -5,7 +5,7 @@ This document provides essential information for agents working on this Jekyll-b
 ## Project Overview
 
 This is a **Jekyll 4.3** static site generator project for a personal blog hosted on GitHub Pages. The site uses:
-- Ruby 3.4.7
+- Ruby 3.4
 - Jekyll with plugins: jekyll-sitemap, jekyll-feed, jekyll-paginate, jemoji
 - Liquid templating
 - Kramdown Markdown with Rouge syntax highlighting
